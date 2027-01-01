@@ -6,11 +6,9 @@ const PREFIX = 'encore-karaoke-2-'
 const load = () => import('peerjs').then(m => m.Peer ?? m.default?.Peer ?? m.default)
 const SILENT = 25_000
 
-export const iceServers = [
-  { urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] },
-  // PeerJS's public relays, for networks that do not let browsers meet directly.
-  { urls: ['turn:eu-0.turn.peerjs.com:3478', 'turn:us-0.turn.peerjs.com:3478'], username: 'peerjs', credential: 'peerjsp' },
-]
+// Finds the way between two home networks. Strict mobile networks would need a relay (TURN) server of our own:
+// PeerJS's public ones did not answer when tested in January 2027.
+export const iceServers = [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }]
 const options = { debug: 0, config: { iceServers } }
 
 export class HostLink {

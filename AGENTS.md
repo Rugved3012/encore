@@ -20,5 +20,8 @@ Codex made the first version on 29 December 2026 (a local server). This is the p
 - The content policy in `vercel.json` allows no inline scripts. Clicks go through `data-do` (see `core.js`).
 - `scripts/serve.mjs` sends the headers from `vercel.json`, so a blocked address shows up here first.
 
+- GitHub `Rugved3012/encore` (private). Vercel project `sing-encore`, team ROXX, publishes `main` at https://sing-encore.vercel.app
+- Not tested on real phones yet, only in Chrome at phone sizes. iPhone Safari is the one to try first.
+
 ## Ideas, not promised
 A relay server for strict mobile networks, real melodies for scoring, instrumental versions.

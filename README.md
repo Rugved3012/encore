@@ -2,6 +2,8 @@
 
 **Press a song and sing.** It plays, the words light up in time, the room around you moves, and your microphone gives you a score. Alone, or with up to eight friends in a room.
 
+**[sing-encore.vercel.app](https://sing-encore.vercel.app)**
+
 ![The Lucid Dreams stage: a live 3D drive into the sunset](docs/drive.jpg)
 
 Made by [Nikita Kaner](https://github.com/nikitaa679) and [Rugved Korhale](https://github.com/Rugved3012).
@@ -32,7 +34,7 @@ Then open http://localhost:4317 (on Windows, `Start Encore.cmd` does all of this
 | Command | What it does |
 | --- | --- |
 | `npm test` | Songbook, lyrics, pitch and room rules |
-| `node test/rooms.mjs` | Three real Chrome windows make a room, sing a round, vote and leave. Set `SITE` to test a published site |
+| `node test/rooms.mjs` | Three real browsers make a room, sing a round, vote and leave. Set `SITE` to test a published site |
 | `npm run build` | Packs everything into `dist` |
 | `python scripts/art.py` | Cuts the covers from the paintings in `art-src` |
 | `node scripts/share.mjs` | Draws the icons and the link preview |
