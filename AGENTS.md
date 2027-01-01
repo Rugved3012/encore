@@ -7,7 +7,8 @@ Codex made the first version on 29 December 2026 (a local server). This is the p
 - Only famous English and Hindi songs by mainstream artists. No Marathi songs, no filler.
 - Lucid Dreams on a computer is the 3D sunset drive with big translucent lyrics rolling over it. Phones get the normal stage.
 - Neon, moving colours and party poppers are part of the brief.
-- Credits read "Nikita Kaner & Rugved Korhale". No project number until he gives one (13/60 is the poker game).
+- This is Project 14/60. Credits read "Nikita Kaner & Rugved Korhale", with links to both GitHub profiles.
+- It is listed on his GitHub profile and on the combined site nikita-rugved.vercel.app. Change a fact here, change it there.
 - Commits: as `Rugved3012` with the GitHub no-reply address, no "Co-Authored-By" lines. Never write his private email address anywhere.
 - Never put lyrics or recordings into the repository, tests or screenshots.
 

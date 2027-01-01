@@ -6,7 +6,7 @@
 
 ![The Lucid Dreams stage: a live 3D drive into the sunset](docs/drive.jpg)
 
-Made by [Nikita Kaner](https://github.com/nikitaa679) and [Rugved Korhale](https://github.com/Rugved3012).
+Project 14/60 · Made by [Nikita Kaner](https://github.com/nikitaa679) and [Rugved Korhale](https://github.com/Rugved3012).
 
 ## What it does
 

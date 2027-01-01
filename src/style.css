@@ -120,6 +120,8 @@ em { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size
 .page { margin-top: 44px }
 .page h2 { font-size: 38px }
 footer.wrap { margin: 48px auto 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 30px; font-size: 12.5px; color: #a39eb0; padding-top: 25px; border-top: 1px solid var(--line) }
+footer a { text-underline-offset: 3px; text-decoration-color: #ffffff4d }
+.credits { font-size: 14px; color: #ddd7e6 } .credits b { color: #fff }
 
 /* ---- dialogs ---- */
 dialog { width: min(94%, 505px); max-height: 93dvh; background: #1b1923; border: 1px solid #ffffff20; border-radius: 23px; padding: 28px; color: #fff; overscroll-behavior: contain }
