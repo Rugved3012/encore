@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Encore · Karaoke</title>
+<meta name="description" content="Press a song and sing. Encore plays it, lights up the words in time and scores your voice, alone or in a room with friends.">
+<meta name="theme-color" content="#100f15">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Encore · Sing your heart out">
+<meta property="og:description" content="Press a song and sing. Words in time, a live stage, a score, and rooms for friends.">
+<meta property="og:url" content="%SITE%/">
+<meta property="og:image" content="%SITE%/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="%SITE%/">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="%CSS%">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the songs</a>
+<header><div class="wrap row">
+  <button class="brand" data-do="go" data-a="Discover" aria-label="Encore, home"><img src="/mark.svg" alt="" width="38" height="38">encore</button>
+  <nav aria-label="Main"></nav><div class="spacer"></div>
+  <label class="search">%SEARCH%<input id="search" type="search" placeholder="Search songs, artists…" aria-label="Search songs and artists" autocomplete="off"><kbd>/</kbd></label>
+  <button class="upload secondary" data-do="upload" aria-label="Add your own song">%UPLOAD%<span>Add song</span></button>
+  <button id="profile" data-do="profile" aria-label="Your profile"></button>
+</div></header>
+<main id="main" class="wrap"><noscript><p class="empty">Encore needs JavaScript to play songs.</p></noscript></main>
+<footer class="wrap"><span>Encore · Made by Nikita Kaner &amp; Rugved Korhale</span><span>Songs play from their official uploads on <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube</a>. Synced lyrics by the <a href="https://lrclib.net" target="_blank" rel="noopener">LRCLIB</a> community.</span></footer>
+<dialog aria-labelledby="dialogTitle"></dialog>
+<section id="stage" aria-label="Stage" hidden></section>
+<div id="bubbles" aria-hidden="true"></div>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="%JS%"></script>
+</body>
+</html>
